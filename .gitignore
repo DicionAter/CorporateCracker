@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# окружение и секреты
+venv/
+.venv/
+env/
+.env/
+ENV/
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# сборка exe
+build/
+dist/
+
+# записи, скрины и ответы модели
+*.wav
+my_screenshot.png
+response.txt
+
+# арт персонажа
+prjpictures/
+
+# редактор и система
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+need.md
+CorporateCracker.spec
+skill.md
+skills
